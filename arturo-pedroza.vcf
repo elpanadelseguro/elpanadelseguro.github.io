@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Pedroza;Arturo;;;
+FN:Arturo Pedroza
+ORG:El Pana del Seguro
+TITLE:Asesor de seguros
+TEL;TYPE=WORK,VOICE:+15615466840
+EMAIL;TYPE=WORK:arturo@elpanadelseguro.com
+URL:https://elpanadelseguro.com
+X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/arturoeldelseguro
+END:VCARD
